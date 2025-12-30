@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="fav.png" type="image/x-icon">
     <title>Abdullah Özçelik</title>
     <style>
         * {
@@ -126,6 +127,36 @@
             transform: translateY(-2px);
         }
 
+        .skills {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .skill-tag {
+            color: rgba(100, 181, 246, 0.9);
+            font-size: 0.85rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            padding: 8px 15px;
+            border: 1px solid rgba(16, 78, 139, 0.4);
+            border-radius: 20px;
+            background: rgba(16, 78, 139, 0.1);
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .skill-tag:hover {
+            color: #ffffff;
+            border-color: rgba(100, 181, 246, 0.8);
+            background: rgba(16, 78, 139, 0.3);
+            box-shadow: 0 0 15px rgba(100, 181, 246, 0.3);
+            transform: translateY(-2px) scale(1.05);
+        }
+
         @keyframes blink {
             0%, 50% { opacity: 1; }
             51%, 100% { opacity: 0; }
@@ -146,6 +177,10 @@
             .contact a {
                 font-size: 1rem;
             }
+            .skill-tag {
+                font-size: 0.75rem;
+                padding: 6px 12px;
+            }
         }
 
         @media (max-width: 480px) {
@@ -159,6 +194,11 @@
             .contact a {
                 font-size: 0.9rem;
             }
+            .skill-tag {
+                font-size: 0.7rem;
+                padding: 5px 10px;
+                gap: 8px;
+            }
         }
     </style>
 </head>
@@ -171,6 +211,12 @@
         </div>
         <div class="contact">
             <a href="mailto:iletisim@abdullahozcelik.com.tr">iletisim@abdullahozcelik.com.tr</a>
+        </div>
+        <div class="skills">
+            <span class="skill-tag">CyberSec</span>
+            <span class="skill-tag">IT</span>
+            <span class="skill-tag">WEB/MOBILE</span>
+            <span class="skill-tag">SystemAdmin</span>
         </div>
     </div>
 
